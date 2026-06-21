@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(mvn dependency:tree -Dincludes=io.modelcontextprotocol)",
+      "Bash(mvn dependency:tree -Dincludes=modelcontextprotocol)",
+      "Bash(mvn dependency:tree)",
+      "Bash(jar tf *)",
+      "Bash(javap *)",
+      "Bash(cd /tmp)",
+      "Bash(jar xf *)",
+      "Bash(java -version)",
+      "WebSearch",
+      "Bash(curl -v --connect-timeout 10 https://mcp.tavily.com/mcp/)",
+      "Bash(mvn dependency:tree -pl agent/dodo-agent -Dincludes=com.alibaba.cloud.ai,org.springframework.ai)",
+      "Bash(mvn validate *)",
+      "WebFetch(domain:central.sonatype.com)",
+      "Bash(mvn versions:display-dependency-updates -pl agent/dodo-agent -Dincludes=com.alibaba.cloud.ai:*)",
+      "Bash(mvn dependency:tree -pl agent/dodo-agent -Dincludes=com.alibaba.cloud.ai)",
+      "Bash(mvn help:effective-pom -pl agent/dodo-agent)",
+      "WebFetch(domain:java2ai.com)",
+      "Bash(mvn dependency:resolve -pl agent/dodo-agent -DremoteRepositories=https://repo.maven.apache.org/maven2 -Dartifact=com.alibaba.cloud.ai:spring-ai-alibaba-starter-dashscope:1.1.2.0)",
+      "Bash(mvn dependency:get -Dartifact=com.alibaba.cloud.ai:spring-ai-alibaba-starter-dashscope:1.1.2.0)",
+      "Bash(mvn dependency:copy -Dartifact=org.springframework.ai:spring-ai-commons:1.1.2 -DoutputDirectory=/tmp/ai-check)",
+      "Bash(jar -tf /tmp/ai-check/spring-ai-commons-1.1.2.jar)",
+      "Bash(unzip -l ~/.m2/repository/org/springframework/ai/spring-ai-commons/1.1.2/spring-ai-commons-1.1.2.jar)"
+    ]
+  }
+}
